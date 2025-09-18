@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aaron Morales</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <h1>Aaron's First Webpage</h1>
+    <h2>CSULB Student</h2>
+    <h3>Learning HTML and CSS</h3>
+
+        <p><a href="#survey">Questionnaire</a>
+    </p>
+
+    <hr>
+
+    <img src="Fountain.JPG" alt="Fountain" width="300">
+
+    <p>This is a picture of a <b>beautiful</b> fountain located on <i>the CSULB campus</i> by <b>Brotman Hall.</b></p>
+
+    <h2>Reasons why I like this picture</h2>
+    <ol>
+        <li>I took this photo just before sunset, which created the perfect lighting.</li>
+        <li>The image features our famous blue pyramid in the background.</li>
+        <li>It symbolizes my time at CSULB, as I pass it every time I walk through campus.</li>
+    </ol>
+
+    <h3>Learning HTML and CSS</h3>
+    <ul>
+        <li>Understanding the structure of web pages.</li>
+        <li>Styling web pages using CSS.</li>
+        <li>Creating responsive designs for different devices.</li>
+    </ul>
+
+    <h3>My Weekly Schedule</h3>
+    <table border="1">
+        <tr>
+            <th>Day</th>
+            <th>Activity</th>
+            <th>Time</th>
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td>Work</td>
+            <td>8:00 AM - 5:00 PM</td>
+        </tr>
+        <tr>
+            <td>Tuesday (day)</td>
+            <td>Work</td>
+            <td>6:00 AM - 3:00 PM</td>
+        </tr>
+        <tr>
+            <td>Tuesday (evening)</td>
+            <td>Class</td>
+            <td>4:00 PM - 6:45 PM</td>
+        <tr>
+            <td>Wednesday</td>
+            <td>Work</td>
+            <td>8:00 AM - 5:00 PM</td>
+        <tr>
+            <td>Thursday (day)</td>
+            <td>Work</td>
+            <td>8:00 AM - 5:00 PM</td>
+        <tr>
+            <td>Thursday (evening)</td>
+            <td>Class</td>
+            <td>7:00 PM - 9:45 PM</td>
+        <tr>
+            <td>Friday</td>
+            <td>Work</td>
+            <td>8:00 AM - 5:00 PM</td>
+
+        <tr>
+            <td>Saturday and Sunday</td>
+            <td>Homework and Study</td>
+            <td>8:00 AM - 10:00 PM</td>
+        </tr>
+    </table>
+    <hr>
+    <br><br>
+    
+    <form action="submit.html" method="post">
+        <h2 id="survery">Questionnaire</h2>
+
+        <label for="fullName">Name:</label>
+        <input type="text" id="fullName" name="fullName" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+
+        <p>Select a major:</p>
+        <input type="radio" id="cs" name="major" value="Computer Science">>
+        <label for="cs">Computer Science</label><br>
+        <input type="radio" id="ee" name="major" value="Electrical Engineering">
+        <label for="ee">Electrical Engineering</label><br>
+        <input type="radio" id="me" name="major" value="Mechanical Engineering">
+        <label for="me">Mechanical Engineering</label><br>
+
+        <p>Select your hobbies:</p>
+        <input type="checkbox" id="reading" name="hobbies" value="Reading">
+        <label for="reading">Reading</label><br>
+        <input type="checkbox" id="gaming" name="hobbies" value="Gaming">
+        <label for="gaming">Gaming</label><br>
+        <input type="checkbox" id="sports" name="hobbies" value="Sports">
+        <label for="sports">Sports</label><br>
+
+        <p>Select your favorite foods:</p>
+        <select id="foods" name="foods" multiple>
+            <option value="pizza">Pizza</option>
+            <option value="sushi">Sushi</option>
+            <option value="tacos">Tacos</option>
+            <option value="pasta">Pasta</option>
+        </select>
+        <br><br>
+
+        <label for="todayDate">Select Today's date:</label>
+        <input type="date" id="todayDate" name="todayDate">
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <br><br>
+
+    </form>
+</body>
+
+</html>
